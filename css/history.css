@@ -1,0 +1,183 @@
+/* History Page Specific Styles */
+
+/* Image wrapper styles matching introduction page */
+.image-wrapper-intro {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.image-wrapper-intro img {
+    filter: brightness(0.95) contrast(1.05);
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+.image-wrapper-intro:hover img {
+    filter: brightness(1.05) contrast(1.1);
+}
+
+/* Timeline header image */
+.image-wrapper-timeline {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.image-wrapper-timeline img {
+    filter: brightness(0.9) contrast(1.05);
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+.image-wrapper-timeline:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.05) contrast(1.1);
+}
+
+/* Float clearing */
+.clear-both {
+    clear: both;
+}
+
+/* Responsive adjustments for floated images */
+@media (max-width: 768px) {
+    .history-image-left,
+    .history-image-right {
+        float: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-bottom: 1.5rem !important;
+        width: 100% !important;
+    }
+    
+    .history-image-left .image-wrapper-intro,
+    .history-image-right .image-wrapper-intro {
+        max-width: 100%;
+    }
+}
+
+/* Smooth text wrapping for desktop */
+@media (min-width: 769px) {
+    .history-image-left {
+        shape-outside: margin-box;
+    }
+    
+    .history-image-right {
+        shape-outside: margin-box;
+    }
+}
+
+/* Enhanced paragraph styling */
+.content-card p {
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Quote box enhancement */
+.bg-gradient-to-r {
+    background: linear-gradient(90deg, rgba(56, 189, 248, 0.1) 0%, rgba(56, 189, 248, 0) 100%);
+}
+
+/* References section styling */
+.references-list li {
+    transition: transform 0.3s ease, padding-left 0.3s ease;
+}
+
+.references-list li:hover {
+    transform: translateX(5px);
+}
+
+/* Section icon circles */
+.flex .w-12.h-12 {
+    transition: all 0.3s ease;
+}
+
+.flex:hover .w-12.h-12 {
+    transform: scale(1.1);
+    background-color: rgba(56, 189, 248, 0.3);
+}
+
+/* Timeline elements animation */
+.content-card > div {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+}
+
+.content-card > div:nth-child(2) { animation-delay: 0.1s; }
+.content-card > div:nth-child(3) { animation-delay: 0.2s; }
+.content-card > div:nth-child(4) { animation-delay: 0.3s; }
+.content-card > div:nth-child(5) { animation-delay: 0.4s; }
+.content-card > div:nth-child(6) { animation-delay: 0.5s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navigation buttons responsiveness */
+@media (max-width: 640px) {
+    .navigation-btns {
+        flex-direction: column;
+    }
+    
+    .navigation-btns a {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Image loading animation */
+.image-wrapper-intro,
+.image-wrapper-timeline {
+    animation: fadeInScale 0.5s ease-out;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Fallback for images that fail to load */
+.image-wrapper-intro img,
+.image-wrapper-timeline img {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Optional: Add a subtle overlay to images for better text contrast */
+.image-wrapper-intro::after,
+.image-wrapper-timeline::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.05) 0%, transparent 100%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.image-wrapper-intro:hover::after,
+.image-wrapper-timeline:hover::after {
+    opacity: 1;
+}
+
+/* Print styles for references */
+@media print {
+    .references-list a {
+        text-decoration: underline;
+        color: #38bdf8;
+    }
+}

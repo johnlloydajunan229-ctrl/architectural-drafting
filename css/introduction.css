@@ -1,0 +1,118 @@
+/* Introduction Page Specific Styles */
+/* This file contains additional styles specific to the introduction page */
+
+/* Image wrapper enhancements for better blending */
+.image-wrapper-intro {
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.image-wrapper-intro img {
+    filter: brightness(0.95) contrast(1.05);
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+.image-wrapper-intro:hover img {
+    filter: brightness(1.05) contrast(1.1);
+}
+
+/* Float clearing for proper text wrapping */
+.clear-both {
+    clear: both;
+}
+
+/* Responsive adjustments for floated images */
+@media (max-width: 768px) {
+    .intro-image-left,
+    .intro-image-right {
+        float: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-bottom: 1.5rem !important;
+        width: 100% !important;
+    }
+    
+    .intro-image-left .image-wrapper-intro,
+    .intro-image-right .image-wrapper-intro {
+        max-width: 100%;
+    }
+}
+
+/* Smooth text wrapping for desktop */
+@media (min-width: 769px) {
+    .intro-image-left {
+        shape-outside: margin-box;
+    }
+    
+    .intro-image-right {
+        shape-outside: margin-box;
+    }
+}
+
+/* Enhanced paragraph styling */
+.content-card p {
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Quote box enhancement */
+.bg-gradient-to-r {
+    background: linear-gradient(90deg, rgba(56, 189, 248, 0.1) 0%, rgba(56, 189, 248, 0) 100%);
+}
+
+/* Key takeaway cards hover effect */
+.group:hover i {
+    transform: scale(1.1);
+}
+
+/* Navigation buttons responsiveness */
+@media (max-width: 640px) {
+    .navigation-btns {
+        flex-direction: column;
+    }
+    
+    .navigation-btns a {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Image loading animation */
+.image-wrapper-intro {
+    animation: fadeInScale 0.5s ease-out;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Fallback for images that fail to load */
+.image-wrapper-intro img {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Optional: Add a subtle overlay to images for better text contrast */
+.image-wrapper-intro::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.05) 0%, transparent 100%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.image-wrapper-intro:hover::after {
+    opacity: 1;
+}

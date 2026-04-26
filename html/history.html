@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>History of ADT | Archives</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS (overrides) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/history.css">
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] overflow-x-hidden">
+    <header class="fixed top-0 w-full z-50 bg-gradient-to-r from-[#0f172a]/95 to-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 min-h-[80px] flex items-center animate-slideDown">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="flex items-center gap-3 group">
+                <div class="home-img">
+                    <img src="../img/logo.png" alt="Archives Logo" class="w-[60px] md:w-[70px] h-auto drop-shadow-[0_0_10px_rgba(56,189,248,0.7)] transition-transform duration-500 group-hover:rotate-12">
+                </div>
+                <a href="../index.html" class="logo text-[#38bdf8] text-xl md:text-2xl font-bold uppercase tracking-wider no-relative transition-all duration-300 hover:scale-110 hover:text-[#2dd4bf]">Archives</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">🏠︎ HOME</a>
+                <a href="introduction.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="active text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">» SAMPLES</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-[#38bdf8] text-2xl focus:outline-none transition-transform duration-300 hover:scale-110">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 py-4 animate-slideDown">
+            <div class="container mx-auto px-4 flex flex-col gap-3">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">🏠︎ HOME</a>
+                <a href="introduction.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="active text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">» SAMPLES</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[100px] md:pt-[120px]">
+        <section class="content-container px-4 md:px-8 lg:px-16 py-10">
+            <div class="container mx-auto max-w-6xl">
+                <!-- Page Title -->
+                <div class="text-center mb-12 animate-fadeInUp">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+                        History or <span class="text-[#38bdf8] animate-pulse-slow">Origin of ADT</span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] mx-auto rounded-full"></div>
+                    <p class="text-[#94a3b8] mt-4 text-lg">Tracing the evolution of architectural drafting through the ages</p>
+                </div>
+
+                <!-- Main Content Card -->
+                <div class="content-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 md:p-8 lg:p-10 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 animate-fadeInUp animation-delay-200">
+                    
+                    <!-- Timeline Header Image -->
+                    <div class="mb-8">
+                        <div class="image-wrapper-timeline relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                            <img src="../img/history.jpg" alt="History of Architectural Drafting Timeline" class="w-full h-[300px] md:h-[350px] object-cover transition-transform duration-700 hover:scale-105" onerror="this.src='https://via.placeholder.com/1200x400/1e293b/38bdf8?text=History+of+Architectural+Drafting+Timeline'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/70 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                <span class="text-white text-sm font-semibold bg-[#38bdf8]/90 px-4 py-2 rounded-full backdrop-blur-sm">Evolution of ADT Through History</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section: Early Beginnings -->
+                    <div class="mb-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-full bg-[#38bdf8]/20 flex items-center justify-center">
+                                <i class="fas fa-pen-fancy text-[#38bdf8] text-xl"></i>
+                            </div>
+                            <h2 class="text-2xl md:text-3xl font-bold text-[#38bdf8]">Early Beginnings</h2>
+                        </div>
+                        <div class="history-image-left float-left mr-6 mb-4 w-full md:w-[350px]">
+                            <div class="image-wrapper-intro relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                                <img src="../img/history1.jpg" alt="Hand drafting tools" class="w-full h-[200px] object-cover transition-transform duration-700 hover:scale-110" onerror="this.src='https://via.placeholder.com/800x500/1e293b/38bdf8?text=Hand+Drafting+Tools'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                    <span class="text-white text-sm font-semibold bg-[#38bdf8]/90 px-4 py-2 rounded-full backdrop-blur-sm">Traditional Hand Drafting</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify">
+                            Architectural drafting started long before computers existed. In the early days, builders and architects used <span class="text-[#38bdf8] font-semibold">hand-drawn sketches on paper or parchment</span> to plan structures like houses, churches, and bridges. These drawings were made using basic tools like rulers, compasses, and pencils, requiring immense skill and precision.
+                        </p>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify mt-3">
+                            Ancient civilizations, including the Egyptians, Greeks, and Romans, created early architectural drawings on papyrus and stone tablets. These primitive yet sophisticated plans laid the foundation for what would become a highly specialized profession.
+                        </p>
+                    </div>
+                    <div class="clear-both"></div>
+
+                    <!-- Section: Industrial Revolution -->
+                    <div class="mb-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-full bg-[#38bdf8]/20 flex items-center justify-center">
+                                <i class="fas fa-industry text-[#38bdf8] text-xl"></i>
+                            </div>
+                            <h2 class="text-2xl md:text-3xl font-bold text-[#38bdf8]">Industrial Revolution (1700s - 1800s)</h2>
+                        </div>
+                        <div class="history-image-right float-right ml-6 mb-4 w-full md:w-[350px]">
+                            <div class="image-wrapper-intro relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                                <img src="../img/history2.jpg" alt="Blueprints from Industrial Revolution" class="w-full h-[200px] object-cover transition-transform duration-700 hover:scale-110" onerror="this.src='https://via.placeholder.com/800x500/1e293b/2dd4bf?text=Blueprints'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                    <span class="text-white text-sm font-semibold bg-[#2dd4bf]/90 px-4 py-2 rounded-full backdrop-blur-sm">The Birth of Blueprints</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify">
+                            During the <span class="text-[#38bdf8] font-semibold">Industrial Revolution (around the 1700s - 1800s)</span>, construction became more complex with the rise of factories, railways, and large-scale urban development. As a result, drafting also became more detailed and standardized to meet the growing demands of industrialization.
+                        </p>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify mt-3">
+                            This is when <span class="text-[#2dd4bf] font-semibold">"blueprints" became popular</span> — a revolutionary method of copying drawings using a special chemical process that produced white lines on blue paper. This innovation allowed architects to reproduce and share their plans efficiently, transforming the construction industry forever.
+                        </p>
+                    </div>
+                    <div class="clear-both"></div>
+
+                    <!-- Section: Digital Revolution -->
+                    <div class="mb-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-12 h-12 rounded-full bg-[#38bdf8]/20 flex items-center justify-center">
+                                <i class="fas fa-laptop-code text-[#38bdf8] text-xl"></i>
+                            </div>
+                            <h2 class="text-2xl md:text-3xl font-bold text-[#38bdf8]">The Digital Revolution (Late 1900s)</h2>
+                        </div>
+                        <div class="history-image-left float-left mr-6 mb-4 w-full md:w-[350px]">
+                            <div class="image-wrapper-intro relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                                <img src="../img/history3.jpg" alt="CAD Software" class="w-full h-[200px] object-cover transition-transform duration-700 hover:scale-110" onerror="this.src='https://via.placeholder.com/800x500/1e293b/38bdf8?text=CAD+Software+Modern'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                    <span class="text-white text-sm font-semibold bg-[#38bdf8]/90 px-4 py-2 rounded-full backdrop-blur-sm">Modern CAD Technology</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify">
+                            In the late 1900s, drafting changed dramatically with the invention of computers. <span class="text-[#38bdf8] font-semibold">Computer-Aided Design (CAD) software</span> replaced many manual drawing tasks, making designs faster, more accurate, and easier to edit. Programs like AutoCAD revolutionized the industry, allowing for 3D modeling and instant revisions.
+                        </p>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify mt-3">
+                            Today, ADT combines traditional drawing skills with modern digital tools, preparing students for both manual and computer-based drafting work in construction and design industries. Building Information Modeling (BIM) has further advanced the field, enabling collaborative, data-rich 3D models.
+                        </p>
+                    </div>
+                    <div class="clear-both"></div>
+
+                    <!-- Quote Box -->
+                    <div class="bg-gradient-to-r from-[#38bdf8]/10 to-transparent border-l-4 border-[#38bdf8] p-6 md:p-8 rounded-r-xl my-8">
+                        <p class="text-[#f8fafc] leading-relaxed text-justify italic text-lg">
+                            <i class="fas fa-quote-left text-[#38bdf8] text-2xl mr-3"></i>
+                            The evolution from hand-drawn sketches to digital BIM models represents one of the most significant transformations in architectural history — a journey from artistry to precision engineering.
+                            <i class="fas fa-quote-right text-[#38bdf8] text-2xl ml-3 align-bottom"></i>
+                        </p>
+                    </div>
+
+                    <!-- References Section -->
+                    <div class="mt-10 p-6 rounded-xl bg-[#0f172a]/50 border border-[#38bdf8]/20">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i class="fas fa-book-open text-[#38bdf8] text-2xl"></i>
+                            <h3 class="text-xl font-bold text-white">References</h3>
+                        </div>
+                        <ul class="space-y-2 text-[#cbd5e1] text-sm">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-[#38bdf8] text-sm mt-1"></i>
+                                <span>Ching, F. D. K. (2015). <span class="italic">Architectural Graphics</span>. Wiley.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-[#38bdf8] text-sm mt-1"></i>
+                                <span>Leach, N. (2014). <span class="italic">Architectural Drafting and Design</span>. Prentice Hall.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-[#38bdf8] text-sm mt-1"></i>
+                                <span>CAD Standards and History Overview. (n.d.). Autodesk Knowledge Network. <a href="https://www.autodesk.com" target="_blank" class="text-[#2dd4bf] hover:underline">https://www.autodesk.com</a></span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-[#38bdf8] text-sm mt-1"></i>
+                                <span>Roth, L. M., & Clark, H. (2013). <span class="italic">Understanding Architecture: Its Elements, History, and Meaning</span>. Westview Press.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="navigation-btns flex flex-col sm:flex-row justify-between items-center gap-4 mt-10 pt-6 border-t border-[#38bdf8]/20">
+                        <a href="introduction.html" class="inline-flex items-center gap-2 px-6 py-3 bg-transparent border-2 border-[#38bdf8] text-[#38bdf8] rounded-lg hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-105 w-full sm:w-auto justify-center">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Previous: Introduction</span>
+                        </a>
+                        <a href="../index.html" class="inline-flex items-center gap-2 px-6 py-3 bg-[#1e293b] border-2 border-[#38bdf8]/50 text-[#38bdf8] rounded-lg hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-105 w-full sm:w-auto justify-center">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a>
+                        <a href="subcategories.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] text-[#0f172a] font-semibold rounded-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-[0_0_25px_#38bdf8] w-full sm:w-auto justify-center">
+                            <span>Next: Sub-Categories</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Decorative Floating Elements -->
+    <div class="fixed bottom-5 right-5 text-6xl text-[#38bdf8]/5 pointer-events-none animate-float z-0" aria-hidden="true">
+        <i class="fas fa-clock"></i>
+    </div>
+    <div class="fixed top-1/3 left-5 text-5xl text-[#38bdf8]/5 pointer-events-none animate-float animation-delay-600 z-0" aria-hidden="true">
+        <i class="fas fa-landmark"></i>
+    </div>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = menuBtn.querySelector('i');
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            });
+            
+            // Close mobile menu when clicking a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = menuBtn.querySelector('i');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+/* Samples Page Specific Styles */
+
+/* Gallery grid enhancement */
+.gallery-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* Sample card styling */
+.sample-card {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+/* Image styling */
+.sample-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+/* Hover effects */
+.sample-card:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.7);
+}
+
+/* Overlay animation */
+.sample-card .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, #0f172a, #0f172a 30%, transparent);
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1rem;
+}
+
+.sample-card:hover .overlay {
+    transform: translateY(0);
+}
+
+/* Sample number badge */
+.sample-number {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    background: linear-gradient(135deg, #38bdf8, #2dd4bf);
+    color: #0f172a;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    font-size: 0.75rem;
+    z-index: 20;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.sample-card:hover .sample-number {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+}
+
+/* Overlay text styling */
+.overlay h4 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+    transform: translateY(10px);
+    opacity: 0;
+    transition: all 0.3s ease 0.1s;
+}
+
+.overlay p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+    transform: translateY(10px);
+    opacity: 0;
+    transition: all 0.3s ease 0.2s;
+}
+
+.sample-card:hover .overlay h4,
+.sample-card:hover .overlay p {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Responsive grid */
+@media (max-width: 640px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .sample-card {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+/* Staggered animation for cards */
+.sample-card {
+    animation: fadeInScale 0.5s ease-out forwards;
+    opacity: 0;
+}
+
+/* Staggered delays for 22 cards */
+.sample-card:nth-child(1) { animation-delay: 0.03s; }
+.sample-card:nth-child(2) { animation-delay: 0.06s; }
+.sample-card:nth-child(3) { animation-delay: 0.09s; }
+.sample-card:nth-child(4) { animation-delay: 0.12s; }
+.sample-card:nth-child(5) { animation-delay: 0.15s; }
+.sample-card:nth-child(6) { animation-delay: 0.18s; }
+.sample-card:nth-child(7) { animation-delay: 0.21s; }
+.sample-card:nth-child(8) { animation-delay: 0.24s; }
+.sample-card:nth-child(9) { animation-delay: 0.27s; }
+.sample-card:nth-child(10) { animation-delay: 0.30s; }
+.sample-card:nth-child(11) { animation-delay: 0.33s; }
+.sample-card:nth-child(12) { animation-delay: 0.36s; }
+.sample-card:nth-child(13) { animation-delay: 0.39s; }
+.sample-card:nth-child(14) { animation-delay: 0.42s; }
+.sample-card:nth-child(15) { animation-delay: 0.45s; }
+.sample-card:nth-child(16) { animation-delay: 0.48s; }
+.sample-card:nth-child(17) { animation-delay: 0.51s; }
+.sample-card:nth-child(18) { animation-delay: 0.54s; }
+.sample-card:nth-child(19) { animation-delay: 0.57s; }
+.sample-card:nth-child(20) { animation-delay: 0.60s; }
+.sample-card:nth-child(21) { animation-delay: 0.63s; }
+.sample-card:nth-child(22) { animation-delay: 0.66s; }
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Navigation buttons responsiveness */
+@media (max-width: 640px) {
+    .navigation-btns {
+        flex-direction: column;
+    }
+    
+    .navigation-btns a {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Card inner glow effect on hover */
+.sample-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.1), transparent);
+    transition: left 0.6s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.sample-card:hover::before {
+    left: 100%;
+}
+
+/* Fallback image styling */
+.sample-card img[onerror] {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Active navigation link */
+nav a.active,
+#mobile-menu a.active {
+    color: #2dd4bf;
+    text-shadow: 0 0 15px #2dd4bf;
+}

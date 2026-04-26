@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Introduction to ADT | Archives</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS (overrides) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/introduction.css">
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] overflow-x-hidden">
+    <header class="fixed top-0 w-full z-50 bg-gradient-to-r from-[#0f172a]/95 to-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 min-h-[80px] flex items-center animate-slideDown">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="flex items-center gap-3 group">
+                <div class="home-img">
+                    <img src="../img/logo.png" alt="Archives Logo" class="w-[60px] md:w-[70px] h-auto drop-shadow-[0_0_10px_rgba(56,189,248,0.7)] transition-transform duration-500 group-hover:rotate-12">
+                </div>
+                <a href="../index.html" class="logo text-[#38bdf8] text-xl md:text-2xl font-bold uppercase tracking-wider no-relative transition-all duration-300 hover:scale-110 hover:text-[#2dd4bf]">Archives</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">🏠︎ HOME</a>
+                <a href="introduction.html" class="active text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">» SAMPLES</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-[#38bdf8] text-2xl focus:outline-none transition-transform duration-300 hover:scale-110">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 py-4 animate-slideDown">
+            <div class="container mx-auto px-4 flex flex-col gap-3">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">🏠︎ HOME</a>
+                <a href="introduction.html" class="active text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">» SAMPLES</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[100px] md:pt-[120px]">
+        <section class="content-container px-4 md:px-8 lg:px-16 py-10">
+            <div class="container mx-auto max-w-6xl">
+                <!-- Page Title -->
+                <div class="text-center mb-12 animate-fadeInUp">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+                        What is <span class="text-[#38bdf8] animate-pulse-slow">ADT</span>?
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Main Content Card -->
+                <div class="content-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 md:p-8 lg:p-10 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 animate-fadeInUp animation-delay-200">
+                    
+                    <!-- Introduction Title -->
+                    <div class="mb-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-[#38bdf8] mb-4 flex items-center gap-2">
+                            <i class="fas fa-graduation-cap text-2xl"></i>
+                            <span>Introduction to Architectural Drafting Technology</span>
+                        </h2>
+                        <div class="h-0.5 w-20 bg-gradient-to-r from-[#38bdf8] to-transparent"></div>
+                    </div>
+
+                    <!-- First Paragraph with Left-Aligned Image (Landscape) -->
+                    <div class="mb-8">
+                        <div class="intro-image-left float-left mr-6 mb-4 w-full md:w-[350px] lg:w-[400px]">
+                            <div class="image-wrapper-intro relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                                <img src="../img/intro1.jpg" alt="Architectural Drafting Example 1" class="w-full h-[220px] md:h-[250px] object-cover transition-transform duration-700 hover:scale-110" onerror="this.src='https://via.placeholder.com/800x500/1e293b/38bdf8?text=Architectural+Drafting+Sample'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                    <span class="text-white text-sm font-semibold bg-[#38bdf8]/90 px-4 py-2 rounded-full backdrop-blur-sm">Technical Drawing Sample</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify">
+                            <span class="text-[#38bdf8] font-semibold text-lg">Architectural Drafting Technology (ADT)</span> is a comprehensive course and professional field that focuses on creating precise technical drawings used in building design and construction. These detailed drawings serve as the visual roadmap showing exactly how a structure will look and how it should be built, including critical measurements, spatial layouts, and material specifications.
+                        </p>
+                    </div>
+                    
+                    <div class="clear-both"></div>
+
+                    <!-- Second Paragraph with Right-Aligned Image (Landscape) -->
+                    <div class="mb-8">
+                        <div class="intro-image-right float-right ml-6 mb-4 w-full md:w-[350px] lg:w-[400px]">
+                            <div class="image-wrapper-intro relative rounded-xl overflow-hidden border-2 border-[#38bdf8]/30 hover:border-[#38bdf8] transition-all duration-500 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] bg-[#0f172a]">
+                                <img src="../img/intro2.jpg" alt="CAD Software Example" class="w-full h-[220px] md:h-[250px] object-cover transition-transform duration-700 hover:scale-110" onerror="this.src='https://via.placeholder.com/800x500/1e293b/2dd4bf?text=CAD+Software+Example'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/80 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                                    <span class="text-white text-sm font-semibold bg-[#2dd4bf]/90 px-4 py-2 rounded-full backdrop-blur-sm">CAD Software Example</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify">
+                            Professionals in ADT utilize both traditional manual drafting techniques and cutting-edge computer software like <span class="text-[#2dd4bf] font-semibold">AutoCAD, Revit, and SketchUp</span> to transform architects' creative visions into clear, accurate, and executable plans. These meticulously crafted blueprints enable engineers, builders, and contractors to understand exactly what needs to be constructed, minimizing errors and ensuring structural integrity.
+                        </p>
+                    </div>
+                    
+                    <div class="clear-both"></div>
+                        
+                        <div class="bg-gradient-to-r from-[#38bdf8]/10 to-transparent border-l-4 border-[#38bdf8] p-6 md:p-8 rounded-r-xl my-8">
+                            <p class="text-[#f8fafc] leading-relaxed text-justify italic text-lg">
+                                <i class="fas fa-quote-left text-[#38bdf8] text-2xl mr-3"></i>
+                                In simple terms, ADT serves as the <span class="text-[#38bdf8] font-bold">"visual language" of buildings</span> — a universal communication system that translates abstract architectural ideas into detailed, dimensionally-accurate drawings that guide every phase of construction.
+                                <i class="fas fa-quote-right text-[#38bdf8] text-2xl ml-3 align-bottom"></i>
+                            </p>
+                        </div>
+                        
+                        <p class="text-[#cbd5e1] leading-relaxed text-justify mb-6">
+                            Mastering architectural drafting technology opens doors to diverse and rewarding careers in architecture firms, engineering companies, construction management, urban planning, and specialized building design. Whether working on cozy residential homes, soaring commercial skyscrapers, industrial complexes, or sustainable green buildings, ADT professionals play an absolutely crucial role in bringing architectural visions from concept to reality.
+                        </p>
+
+                    <!-- Key Takeaways -->
+                    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-[#38bdf8]/5 hover:bg-[#38bdf8]/10 transition-all duration-300 group cursor-pointer">
+                            <i class="fas fa-pencil-ruler text-[#38bdf8] text-2xl mt-1 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h3 class="font-semibold text-white">Manual & Digital</h3>
+                                <p class="text-sm text-[#94a3b8]">Combines hand-drawing with modern CAD software</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-[#38bdf8]/5 hover:bg-[#38bdf8]/10 transition-all duration-300 group cursor-pointer">
+                            <i class="fas fa-drafting-compass text-[#38bdf8] text-2xl mt-1 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h3 class="font-semibold text-white">Precision Focus</h3>
+                                <p class="text-sm text-[#94a3b8]">Ensures accurate measurements & specifications</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-[#38bdf8]/5 hover:bg-[#38bdf8]/10 transition-all duration-300 group cursor-pointer">
+                            <i class="fas fa-building text-[#38bdf8] text-2xl mt-1 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h3 class="font-semibold text-white">Construction Ready</h3>
+                                <p class="text-sm text-[#94a3b8]">Produces plans contractors can follow directly</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-[#38bdf8]/5 hover:bg-[#38bdf8]/10 transition-all duration-300 group cursor-pointer">
+                            <i class="fas fa-chalkboard-user text-[#38bdf8] text-2xl mt-1 group-hover:scale-110 transition-transform"></i>
+                            <div>
+                                <h3 class="font-semibold text-white">Career Growth</h3>
+                                <p class="text-sm text-[#94a3b8]">Roles in architecture, engineering & construction</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="navigation-btns flex flex-col sm:flex-row justify-between items-center gap-4 mt-10 pt-6 border-t border-[#38bdf8]/20">
+                        <a href="../index.html" class="inline-flex items-center gap-2 px-6 py-3 bg-transparent border-2 border-[#38bdf8] text-[#38bdf8] rounded-lg hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-105 w-full sm:w-auto justify-center">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Back to Home</span>
+                        </a>
+                        <a href="history.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] text-[#0f172a] font-semibold rounded-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-[0_0_25px_#38bdf8] w-full sm:w-auto justify-center">
+                            <span>Next: History of ADT</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Decorative Floating Elements -->
+    <div class="fixed bottom-5 right-5 text-6xl text-[#38bdf8]/5 pointer-events-none animate-float z-0" aria-hidden="true">
+        <i class="fas fa-cube"></i>
+    </div>
+    <div class="fixed top-1/3 left-5 text-5xl text-[#38bdf8]/5 pointer-events-none animate-float animation-delay-600 z-0" aria-hidden="true">
+        <i class="fas fa-drafting-compass"></i>
+    </div>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = menuBtn.querySelector('i');
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            });
+            
+            // Close mobile menu when clicking a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = menuBtn.querySelector('i');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Drafting Samples | Archives</title>
+    <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS (overrides) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/samples.css">
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] overflow-x-hidden">
+    <header class="fixed top-0 w-full z-50 bg-gradient-to-r from-[#0f172a]/95 to-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 min-h-[80px] flex items-center animate-slideDown">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="flex items-center gap-3 group">
+                <div class="home-img">
+                    <img src="../img/logo.png" alt="Archives Logo" class="w-[60px] md:w-[70px] h-auto drop-shadow-[0_0_10px_rgba(56,189,248,0.7)] transition-transform duration-500 group-hover:rotate-12">
+                </div>
+                <a href="../index.html" class="logo text-[#38bdf8] text-xl md:text-2xl font-bold uppercase tracking-wider no-relative transition-all duration-300 hover:scale-110 hover:text-[#2dd4bf]">Archives</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">🏠︎ HOME</a>
+                <a href="introduction.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="active text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">» SAMPLES</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-[#38bdf8] text-2xl focus:outline-none transition-transform duration-300 hover:scale-110">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 py-4 animate-slideDown">
+            <div class="container mx-auto px-4 flex flex-col gap-3">
+                <a href="../index.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">🏠︎ HOME</a>
+                <a href="introduction.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⬩➤ INTRODUCTION</a>
+                <a href="history.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⏱ HISTORY</a>
+                <a href="subcategories.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">ᯓ SUB-CATEGORIES</a>
+                <a href="samples.html" class="active text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">» SAMPLES</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[100px] md:pt-[120px]">
+        <section class="content-container px-4 md:px-8 lg:px-16 py-10">
+            <div class="container mx-auto max-w-7xl">
+                <!-- Page Title -->
+                <div class="text-center mb-12 animate-fadeInUp">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+                        Drafting <span class="text-[#38bdf8] animate-pulse-slow">Samples</span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] mx-auto rounded-full"></div>
+                    <p class="text-[#94a3b8] mt-4 text-lg">Explore the diverse technical applications of Architectural Drafting Technology through these visual examples</p>
+                </div>
+
+                <!-- Main Content Card -->
+                <div class="content-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 md:p-8 lg:p-10 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 animate-fadeInUp animation-delay-200">
+                    
+                    <!-- Gallery Grid -->
+                    <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                        
+                        <!-- 1. Architectural Design -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">01</span>
+                            <img src="../img/samp1.jpg" alt="Architectural Design" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Architectural+Design'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Architectural Design</h4>
+                                <p class="text-[#cbd5e1] text-sm">Planning the layout, structure, and appearance of a building. Designing a 2-bedroom house, planning the arrangement of rooms.</p>
+                            </div>
+                        </div>
+
+                        <!-- 2. Structural Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">02</span>
+                            <img src="../img/samp2.jpg" alt="Structural Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Structural+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Structural Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Focuses on the strength and support of a building. Drawing columns, beams, and foundations of a house.</p>
+                            </div>
+                        </div>
+
+                        <!-- 3. Interior Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">03</span>
+                            <img src="../img/samp3.jpg" alt="Interior Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Interior+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Interior Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Focuses on the inside design and layout. Arranging furniture, lights, and ceiling plans.</p>
+                            </div>
+                        </div>
+
+                        <!-- 4. MEP Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">04</span>
+                            <img src="../img/samp4.jpg" alt="MEP Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=MEP+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">MEP Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Mechanical, Electrical, Plumbing systems. Drawing wiring, pipes, and air-conditioning layout.</p>
+                            </div>
+                        </div>
+
+                        <!-- 5. Landscape Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">05</span>
+                            <img src="../img/samp5.jpg" alt="Landscape Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Landscape+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Landscape Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Focuses on outdoor areas around the building. Drawing plants, pathways, and garden lights.</p>
+                            </div>
+                        </div>
+
+                        <!-- 6. Floor Plan Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">06</span>
+                            <img src="../img/samp6.jpg" alt="Floor Plan Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Floor+Plan+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Floor Plan Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Top view of a building layout. Showing rooms, walls, and door locations from above.</p>
+                            </div>
+                        </div>
+
+                        <!-- 7. Elevation Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">07</span>
+                            <img src="../img/samp7.jpg" alt="Elevation Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Elevation+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Elevation Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Side view of a building. Showing the front or side design of a house.</p>
+                            </div>
+                        </div>
+
+                        <!-- 8. Cross-section Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">08</span>
+                            <img src="../img/samp8.jpg" alt="Cross-section Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Cross-section+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Cross-section Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Cut view of a building to see inside parts. Showing layers of walls, floors, and structure.</p>
+                            </div>
+                        </div>
+
+                        <!-- 9. Site Plan Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">09</span>
+                            <img src="../img/samp9.jpg" alt="Site Plan Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Site+Plan+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Site Plan Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Shows where the building is located on the land. Position of the house, road, and lot boundaries.</p>
+                            </div>
+                        </div>
+
+                        <!-- 10. Working Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">10</span>
+                            <img src="../img/samp10.jpg" alt="Working Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Working+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Working Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Final detailed drawings used for construction. Complete plans with sizes, materials, and notes.</p>
+                            </div>
+                        </div>
+
+                        <!-- 11. As-built Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">11</span>
+                            <img src="../img/samp11.jpg" alt="As-built Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=As-built+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">As-built Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Updated drawings after construction is finished. Showing actual changes made during building.</p>
+                            </div>
+                        </div>
+
+                        <!-- 12. Shop Drawings -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">12</span>
+                            <img src="../img/samp12.jpg" alt="Shop Drawings" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Shop+Drawings'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Shop Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Detailed drawings made by contractors for specific parts. Design of windows, doors, or steel parts.</p>
+                            </div>
+                        </div>
+
+                        <!-- 13. CAD -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">13</span>
+                            <img src="../img/samp13.jpg" alt="CAD" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=CAD+Software'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">CAD (Computer-Aided Design)</h4>
+                                <p class="text-[#cbd5e1] text-sm">Using a computer to create drawings. Making a floor plan in AutoCAD, creating 3D models in SketchUp.</p>
+                            </div>
+                        </div>
+
+                        <!-- 14. BIM -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">14</span>
+                            <img src="../img/samp14.jpg" alt="BIM" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=BIM+Modeling'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">BIM (Building Information Modeling)</h4>
+                                <p class="text-[#cbd5e1] text-sm">Smart 3D design with full building details. Creating a detailed model using Revit.</p>
+                            </div>
+                        </div>
+
+                        <!-- 15. 3D Visualization -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">15</span>
+                            <img src="../img/samp15.jpg" alt="3D Visualization" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=3D+Visualization'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">3D Visualization / Perspective Drawings</h4>
+                                <p class="text-[#cbd5e1] text-sm">Making the design look real in 3D. Rendering a house using Lumion.</p>
+                            </div>
+                        </div>
+
+                        <!-- 16. Foundation Plan -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">16</span>
+                            <img src="../img/samp16.jpg" alt="Foundation Plan" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Foundation+Plan'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Foundation Plan</h4>
+                                <p class="text-[#cbd5e1] text-sm">Shows the base or footing of the building. Layout of foundation and support walls.</p>
+                            </div>
+                        </div>
+
+                        <!-- 17. Roof Plan -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">17</span>
+                            <img src="../img/samp17.png" alt="Roof Plan" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Roof+Plan'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Roof Plan / Roof Framing Plan</h4>
+                                <p class="text-[#cbd5e1] text-sm">Shows the roof design and structure. Shape of the roof and placement of trusses.</p>
+                            </div>
+                        </div>
+
+                        <!-- 18. Reflected Ceiling Plan -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">18</span>
+                            <img src="../img/samp18.jpg" alt="Reflected Ceiling Plan" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Reflected+Ceiling+Plan'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Reflected Ceiling Plan (RCP)</h4>
+                                <p class="text-[#cbd5e1] text-sm">Shows the ceiling layout as if viewed from below. Placement of lights, ceiling design, and vents.</p>
+                            </div>
+                        </div>
+
+                        <!-- 19. Freehand Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">19</span>
+                            <img src="../img/samp19.jpg" alt="Freehand Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Freehand+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Freehand Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Drawing without using instruments; used for quick ideas. Sketching a house layout on paper.</p>
+                            </div>
+                        </div>
+
+                        <!-- 20. Instrument Drafting -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">20</span>
+                            <img src="../img/samp20.png" alt="Instrument Drafting" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Instrument+Drafting'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Instrument Drafting</h4>
+                                <p class="text-[#cbd5e1] text-sm">Drawing using tools for accuracy and precision. Using T-square and triangle for exact lines.</p>
+                            </div>
+                        </div>
+
+                        <!-- 21. Building Materials -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">21</span>
+                            <img src="../img/samp21.jpg" alt="Building Materials" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Building+Materials'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Building Materials and Construction</h4>
+                                <p class="text-[#cbd5e1] text-sm">Study of materials and how buildings are constructed. Using concrete, wood, or steel.</p>
+                            </div>
+                        </div>
+
+                        <!-- 22. Blueprint Reading -->
+                        <div class="sample-card group relative rounded-xl overflow-hidden border border-[#38bdf8]/30 bg-[#0f172a] transition-all duration-500 hover:translate-y-[-10px] hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:border-[#38bdf8] cursor-pointer">
+                            <span class="sample-number absolute top-3 left-3 bg-[#38bdf8] text-[#0f172a] px-2 py-1 rounded-md font-bold text-xs z-10 shadow-lg">22</span>
+                            <img src="../img/samp22.jpg" alt="Blueprint Reading" class="w-full h-56 object-cover transition-all duration-500 group-hover:scale-110 group-hover:brightness-75" onerror="this.src='https://via.placeholder.com/400x300/1e293b/38bdf8?text=Blueprint+Reading'">
+                            <div class="overlay absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-400 flex flex-col justify-end p-4">
+                                <h4 class="text-[#38bdf8] font-bold text-lg mb-1">Blueprint Reading (Plan Reading)</h4>
+                                <p class="text-[#cbd5e1] text-sm">Understanding and interpreting drawings and symbols. Reading a floor plan, identifying symbols.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="navigation-btns flex flex-col sm:flex-row justify-between items-center gap-4 mt-10 pt-6 border-t border-[#38bdf8]/20">
+                        <a href="subcategories.html" class="inline-flex items-center gap-2 px-6 py-3 bg-transparent border-2 border-[#38bdf8] text-[#38bdf8] rounded-lg hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-105 w-full sm:w-auto justify-center">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Previous: Sub-Categories</span>
+                        </a>
+                        <a href="../index.html" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#38bdf8] to-[#2dd4bf] text-[#0f172a] font-semibold rounded-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-[0_0_25px_#38bdf8] w-full sm:w-auto justify-center">
+                            <i class="fas fa-home"></i>
+                            <span>Back to Home</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Decorative Floating Elements -->
+    <div class="fixed bottom-5 right-5 text-6xl text-[#38bdf8]/5 pointer-events-none animate-float z-0" aria-hidden="true">
+        <i class="fas fa-images"></i>
+    </div>
+    <div class="fixed top-1/3 left-5 text-5xl text-[#38bdf8]/5 pointer-events-none animate-float animation-delay-600 z-0" aria-hidden="true">
+        <i class="fas fa-camera"></i>
+    </div>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = menuBtn.querySelector('i');
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                }
+            });
+            
+            // Close mobile menu when clicking a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = menuBtn.querySelector('i');
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        }
+    </script>
+</body>
+</html>

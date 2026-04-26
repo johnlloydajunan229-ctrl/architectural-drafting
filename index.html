@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Architectural Drafting in Minutes | Archives</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS (overrides) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0f172a] text-[#f8fafc] overflow-x-hidden">
+    <header class="fixed top-0 w-full z-50 bg-gradient-to-r from-[#0f172a]/95 to-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 min-h-[80px] flex items-center animate-slideDown">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo/Brand -->
+            <div class="flex items-center gap-3 group">
+                <div class="home-img">
+                    <img src="img/logo.png" alt="Archives Logo" class="w-[60px] md:w-[70px] h-auto drop-shadow-[0_0_10px_rgba(56,189,248,0.7)] transition-transform duration-500 group-hover:rotate-12">
+                </div>
+                <a href="index.html" class="logo text-[#38bdf8] text-xl md:text-2xl font-bold uppercase tracking-wider no-relative transition-all duration-300 hover:scale-110 hover:text-[#2dd4bf]">Archives</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="index.html" class="active text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">🏠︎ HOME</a>
+                <a href="html/introduction.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⬩➤ INTRODUCTION</a>
+                <a href="html/history.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">⏱ HISTORY</a>
+                <a href="html/subcategories.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">ᯓ SUB-CATEGORIES</a>
+                <a href="html/samples.html" class="text-[#f8fafc] no-underline font-semibold text-sm hover:text-[#2dd4bf] transition-all duration-300 hover:scale-110">» SAMPLES</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-[#38bdf8] text-2xl focus:outline-none transition-transform duration-300 hover:scale-110">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#0f172a]/95 backdrop-blur-lg border-b-2 border-[#38bdf8]/30 py-4 animate-slideDown">
+            <div class="container mx-auto px-4 flex flex-col gap-3">
+                <a href="index.html" class="active text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">🏠︎ HOME</a>
+                <a href="html/introduction.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⬩➤ INTRODUCTION</a>
+                <a href="html/history.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">⏱ HISTORY</a>
+                <a href="html/subcategories.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">ᯓ SUB-CATEGORIES</a>
+                <a href="html/samples.html" class="text-[#f8fafc] no-underline font-semibold py-2 px-4 hover:bg-[#38bdf8]/10 rounded-lg transition-all duration-300 hover:translate-x-2">» SAMPLES</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[100px] md:pt-[120px]">
+        <section class="home min-h-screen flex items-center px-4 md:px-8 lg:px-16 py-10 relative">
+            <div class="container mx-auto">
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 text-center md:text-left animate-fadeInUp">
+                    Learn Architectural Drafting in <span class="text-[#38bdf8] animate-pulse-slow">Minutes</span>
+                </h1>
+                <h3 class="typing-text text-base md:text-xl mb-8 text-center md:text-left animate-fadeInUp animation-delay-200">
+                    Master the fundamentals and basics of ADT in the easiest way!
+                </h3>
+               
+                <!-- Social Icons -->
+                <div class="flex gap-4 mb-12 justify-center md:justify-start animate-fadeInUp animation-delay-400">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link relative w-11 h-11 flex items-center justify-center border-2 border-[#38bdf8] rounded-full text-[#38bdf8] hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-125 hover:rotate-12">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link relative w-11 h-11 flex items-center justify-center border-2 border-[#38bdf8] rounded-full text-[#38bdf8] hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-125 hover:rotate-12">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="http://x.com/" target="_blank" class="social-link relative w-11 h-11 flex items-center justify-center border-2 border-[#38bdf8] rounded-full text-[#38bdf8] hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-300 hover:scale-125 hover:rotate-12">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+                
+                <!-- Developers Section -->
+                <div class="mb-12">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center md:text-left animate-fadeInUp animation-delay-600">
+                        <span class="relative inline-block">
+                            👥 Meet the Developers
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-[#38bdf8] transform scale-x-0 transition-transform duration-500 group-hover:scale-x-100"></span>
+                        </span>
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Developer Card 1 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-200">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile1.jpg" alt="John Lloyd" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">AJUNAN, JOHN LLOYD L.</h3>
+                                <a href="https://www.facebook.com/lloyd.ajunan.9" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Developer Card 2 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-400">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile2.jpg" alt="Hannah Lia" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">AJUNAN, HANNAH LIA U.</h3>
+                                <a href="https://facebook.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Developer Card 3 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-600">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile3.jpg" alt="Sean Mikko" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">DELA PEÑA, SEAN MIKKO E.</h3>
+                                <a href="https://facebook.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Developer Card 4 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-800">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile4.jpg" alt="Jhana Faith" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">MENDOZA, JHANA FAITH J.</h3>
+                                <a href="https://facebook.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Developer Card 5 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-1000">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile5.jpg" alt="Gracell" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">NAGAL, GRACELL A.</h3>
+                                <a href="https://facebook.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Developer Card 6 -->
+                        <div class="developer-card bg-[#1e293b]/50 backdrop-blur-sm rounded-xl p-6 border border-[#38bdf8]/20 hover:border-[#38bdf8]/50 transition-all duration-500 hover:transform hover:scale-105 hover:shadow-[0_0_30px_rgba(56,189,248,0.3)] animate-fadeInUp animation-delay-1200">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-[#38bdf8] to-[#2dd4bf] p-1 mb-4 transition-all duration-500 hover:rotate-180">
+                                    <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center overflow-hidden">
+                                        <img src="img/profile6.jpg" alt="Jemimah" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white mb-3 transition-all duration-300 hover:text-[#38bdf8]">PADUA, JEMIMAH S.</h3>
+                                <a href="https://facebook.com" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-[#1877f2] text-white rounded-lg hover:bg-[#0d5ab9] transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span class="text-sm">Facebook</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center md:text-left animate-fadeInUp animation-delay-1400">
+                    <a href="html/introduction.html" class="btn-rect inline-block px-8 md:px-12 py-3 md:py-4 text-base md:text-lg font-semibold uppercase tracking-wider bg-transparent border-2 border-[#38bdf8] text-[#38bdf8] hover:bg-[#38bdf8] hover:text-[#0f172a] transition-all duration-500 hover:scale-110 hover:shadow-[0_0_25px_#38bdf8] relative overflow-hidden group">
+                        <span class="relative z-10">𝗟𝗲𝗮𝗿𝗻 𝗡𝗼𝘄</span>
+                        <span class="absolute inset-0 bg-[#38bdf8] transform translate-x-full transition-transform duration-500 group-hover:translate-x-0"></span>
+                    </a>
+                </div>
+                
+                <div class="hero-icon hidden md:block absolute right-[5%] bottom-[10%] text-8xl text-[#38bdf8]/10 pointer-events-none animate-float" aria-hidden="true">
+                    <i class="fas fa-pencil-ruler"></i>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = menuBtn.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+</html>
