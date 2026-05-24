@@ -17,7 +17,7 @@ body::before {
     left: 0;
     width: 100%;
     height: 100%;
-    background: url('../construction-polygonal-wireframe-building-under-600nw-2636178939.webp') no-repeat center center/cover;
+    background: url('../img/background.jpg') no-repeat center center/cover;
     filter: blur(5px) brightness(0.35);
     z-index: -1;
     transform: scale(1.1);
